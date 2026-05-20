@@ -1,0 +1,5 @@
+name: fyp_env
+channels:
+dependencies:
+
+prefix: "/data/bio/chenyangli21/.local/share/mamba/envs/fyp_env"
